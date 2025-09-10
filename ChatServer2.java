@@ -6,7 +6,8 @@ import java.util.*;
 import java.util.concurrent.CopyOnWriteArrayList;
 
 public class ChatServer2 {
-	
+
+	//ANSI escape codes for colour coding the terminal output
     public static final String RESET = "\033[0m";
     public static final String GREEN = "\033[32m";
     public static final String CYAN = "\033[36m";
@@ -119,5 +120,6 @@ public class ChatServer2 {
         }
     }
 }
+
 
 
